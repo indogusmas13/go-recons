@@ -1,5 +1,8 @@
 # gorecon
 
+[![Go Version](https://img.shields.io/badge/go-1.24%2B-00ADD8?logo=go)](https://go.dev/)
+[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
+
 A minimal pentest reconnaissance tool written in Go, using only the standard library.
 
 > **Legal notice:** Use this tool only against targets you own or have explicit written permission to test. Unauthorized scanning may be illegal in your jurisdiction. The tool refuses to run unless you pass `-authorized`.
@@ -20,8 +23,8 @@ A minimal pentest reconnaissance tool written in Go, using only the standard lib
 ## Installation
 
 ```bash
-git clone <your-repo-url> gorecon
-cd gorecon
+git clone https://github.com/indogusmas13/go-recons.git
+cd go-recons
 go build -o gorecon .
 ```
 
@@ -138,3 +141,14 @@ Empty fields are omitted from the actual output.
 | `go.mod` | Go module definition |
 | `subdomains.txt` | Small sample wordlist (30 entries) |
 | `README.md` | This file |
+| `LICENSE` | Apache License 2.0 |
+
+## Contributing
+
+Issues and pull requests are welcome at <https://github.com/indogusmas13/go-recons>.
+
+## License
+
+Copyright 2026 indogusmas13
+
+Licensed under the [Apache License, Version 2.0](LICENSE). You may use, modify and distribute this software, including commercially, provided you keep the license and copyright notice and state significant changes you made. The software is provided "AS IS", without warranties of any kind.
